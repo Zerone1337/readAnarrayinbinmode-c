@@ -1,0 +1,1 @@
+# readAnarrayinbinmode-c
